@@ -8,7 +8,7 @@
 
 [![Latest version](https://img.shields.io/github/v/release/Safidy-Mahefa/dona-releases?label=version&color=2f7d6d)](https://github.com/Safidy-Mahefa/dona-releases/releases/latest)
 ![Windows 64-bit](https://img.shields.io/badge/Windows-64--bit-0078D6)
-![Made in Madagascar](https://img.shields.io/badge/Made_in-Madagascar-555) <img src="https://flagcdn.com/mg.svg" alt="Flag of Madagascar" height="16">
+![Made in Madagascar](https://img.shields.io/badge/Made_in-Madagascar•🇲🇬-555)
 
 [Français](README.md) · **English**
 
