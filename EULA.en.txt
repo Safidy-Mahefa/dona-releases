@@ -1,0 +1,56 @@
+END USER LICENSE AGREEMENT (EULA) - DONA
+
+Last updated: December 2026
+
+Please read this agreement carefully before installing or using DONA (the "Software"). By checking the acceptance box and installing the Software, or by using it, you agree to be bound by these terms. If you do not agree, do not install or use the Software.
+
+1. LICENSOR
+The Software is published by Safidy Mahefa (the "Author").
+Contact: safidymahefa03@gmail.com
+
+2. GRANT OF LICENSE
+DONA is free of charge. The Author grants you a worldwide, non-exclusive, non-transferable, revocable license to install and use the Software, free of charge, on the computers you own or control, for your own personal, non-commercial use. No license key, account or activation is required. The Software is licensed, not sold. The Author retains all rights, title and interest in the Software, including its code, design, name and logo. The source code is private and is not licensed to you.
+
+3. RESTRICTIONS
+You may not, without the Author's prior written permission:
+a) use the Software, or the videos and images you export with it, for commercial purposes: for example monetized content or streams, paid work for clients, or any activity that generates revenue;
+b) copy, modify, translate or create derivative works of the Software, except as allowed by law;
+c) decompile, disassemble or reverse engineer the Software, except where applicable law expressly allows it despite this restriction;
+d) sell, rent, lease or sublicense the Software or the installer, or make any charge for them;
+e) remove or alter any copyright or ownership notice;
+f) use the Software for any unlawful purpose.
+
+3 bis. REDISTRIBUTION ALLOWED
+You may freely share the official installer with other people, provided that you share it unmodified, complete, free of charge and without adding anything to it. Anyone who receives it must accept this agreement to install the Software.
+
+4. YOUR CONTENT
+The music, images, videos, presets and any other files you open or import into the Software remain yours or your licensors'. You are solely responsible for holding the rights needed to use, display and export them (for example copyright on a song or on a background video). The Author claims no ownership over the videos you export, which remain subject to the rights of the third parties whose content you used and to the non-commercial restriction in section 3.
+
+5. AUDIO CAPTURE AND PRIVACY
+The Software can analyze the sound played on your computer ("loopback" mode) or captured by your microphone ("microphone" mode). These modes are disabled by default and only run when you enable them in the Settings. The audio is analyzed locally, in real time, to drive the visuals. It is not recorded, stored or sent anywhere by the Software. The Software does not collect personal data and has no advertising or tracking. Your presets, settings and imported media are stored locally on your computer.
+The Software may start local servers reachable only from your own computer (for example to display media or to communicate with streaming software such as OBS). You are responsible for any use you make of these features.
+
+6. PHOTOSENSITIVITY WARNING
+The Software generates animated and flashing visuals. A very small percentage of people may experience seizures or loss of consciousness when exposed to flashing lights or patterns. If you or a family member has a history of epilepsy or photosensitivity, consult a doctor before use. Stop using the Software immediately if you feel dizzy, disoriented or unwell.
+
+7. THIRD-PARTY COMPONENTS
+The Software includes open-source components (for example Wails, Gorilla WebSocket, miniaudio and others), which remain under their own licenses. Nothing in this agreement limits your rights under those licenses.
+
+8. UPDATES
+The Author may publish updates, but is not obliged to provide updates, support or maintenance.
+
+9. NO WARRANTY
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, NON-INFRINGEMENT, OR UNINTERRUPTED AND ERROR-FREE OPERATION.
+
+10. LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AUTHOR SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, OR FOR ANY LOSS OF DATA, PROFITS OR REVENUE, ARISING FROM THE USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. Nothing in this agreement excludes liability that cannot be excluded under applicable law, nor affects the mandatory rights of consumers.
+
+11. TERMINATION
+This agreement is effective until terminated. It ends automatically if you breach any of its terms. You may end it at any time by uninstalling the Software and deleting all copies. Sections 3, 4, 9, 10 and 12 survive termination.
+
+12. GENERAL
+This agreement applies worldwide, wherever you are located. It is governed by the law applicable at the Author's place of residence, without prejudice to any mandatory consumer-protection rules of your country of residence. If a provision is found unenforceable, the remaining provisions remain in effect. This agreement is the entire agreement between you and the Author regarding the Software. The Author may update this agreement for future versions of the Software; the version shown at installation applies to that version.
+
+For any question: safidymahefa03@gmail.com
+
+(c) 2026 Safidy Mahefa. All rights reserved.

@@ -1,0 +1,56 @@
+CONTRAT DE LICENCE UTILISATEUR FINAL (CLUF) - DONA
+
+Dernière mise à jour : décembre 2026
+
+Veuillez lire attentivement ce contrat avant d'installer ou d'utiliser DONA (le « Logiciel »). En cochant la case d'acceptation et en installant le Logiciel, ou en l'utilisant, vous acceptez d'être lié par les présentes conditions. Si vous êtes en désaccord, n'installez pas et n'utilisez pas le Logiciel.
+
+1. CONCÉDANT
+Le Logiciel est édité par Safidy Mahefa (l'« Auteur »).
+Contact : safidymahefa03@gmail.com
+
+2. OCTROI DE LICENCE
+DONA est gratuit. L'Auteur vous concède une licence mondiale, non exclusive, non transférable et révocable pour installer et utiliser gratuitement le Logiciel sur les ordinateurs dont vous êtes propriétaire ou que vous contrôlez, pour votre usage personnel et non commercial. Aucune clé de licence, aucun compte ni aucune activation n'est requis. Le Logiciel est concédé sous licence, il n'est pas vendu. L'Auteur conserve tous les droits sur le Logiciel, notamment sur son code, son design, son nom et son logo. Le code source est privé et ne vous est pas concédé.
+
+3. RESTRICTIONS
+Sans l'autorisation écrite préalable de l'Auteur, vous ne devez pas :
+a) utiliser le Logiciel, ni les vidéos et images que vous exportez avec lui, à des fins commerciales : par exemple des contenus ou diffusions monétisés, des travaux payés pour des clients, ou toute activité génératrice de revenus ;
+b) copier, modifier, traduire le Logiciel ni en créer des œuvres dérivées, sauf dans les limites permises par la loi ;
+c) décompiler, désassembler ou rétro-concevoir le Logiciel, sauf si la loi applicable l'autorise expressément malgré cette restriction ;
+d) vendre, louer, prêter ou sous-licencier le Logiciel ou son installateur, ni demander de contrepartie pour eux ;
+e) supprimer ou altérer toute mention de droit d'auteur ou de propriété ;
+f) utiliser le Logiciel à des fins illégales.
+
+3 bis. REDISTRIBUTION AUTORISÉE
+Vous pouvez partager librement l'installateur officiel avec d'autres personnes, à condition de le partager non modifié, complet, gratuitement et sans rien y ajouter. Toute personne qui le reçoit doit accepter le présent contrat pour installer le Logiciel.
+
+4. VOS CONTENUS
+Les musiques, images, vidéos, presets et tous autres fichiers que vous ouvrez ou importez dans le Logiciel restent la propriété de vous-même ou de vos concédants. Vous êtes seul responsable de détenir les droits nécessaires pour les utiliser, les afficher et les exporter (par exemple les droits d'auteur d'un morceau ou d'une vidéo de fond). L'Auteur ne revendique aucune propriété sur les vidéos que vous exportez ; elles restent soumises aux droits des tiers dont vous avez utilisé les contenus et à la restriction d'usage non commercial de l'article 3.
+
+5. CAPTURE AUDIO ET VIE PRIVÉE
+Le Logiciel peut analyser le son lu par votre ordinateur (mode « loopback ») ou capté par votre microphone (mode « micro »). Ces modes sont désactivés par défaut et ne fonctionnent que si vous les activez dans les Réglages. Le son est analysé localement, en temps réel, pour piloter les visuels. Il n'est ni enregistré, ni conservé, ni envoyé ailleurs par le Logiciel. Le Logiciel ne collecte aucune donnée personnelle et ne contient ni publicité ni traceur. Vos presets, réglages et médias importés sont stockés localement sur votre ordinateur.
+Le Logiciel peut démarrer des serveurs locaux accessibles uniquement depuis votre propre ordinateur (par exemple pour afficher des médias ou communiquer avec un logiciel de diffusion comme OBS). Vous êtes responsable de l'usage que vous faites de ces fonctions.
+
+6. AVERTISSEMENT SUR LA PHOTOSENSIBILITÉ
+Le Logiciel génère des visuels animés et clignotants. Un très faible pourcentage de personnes peut ressentir des crises ou une perte de connaissance face à des lumières ou motifs clignotants. Si vous ou un proche avez des antécédents d'épilepsie ou de photosensibilité, consultez un médecin avant utilisation. Cessez immédiatement d'utiliser le Logiciel en cas de vertige, de désorientation ou de malaise.
+
+7. COMPOSANTS TIERS
+Le Logiciel intègre des composants open source (par exemple Wails, Gorilla WebSocket, miniaudio et d'autres), qui restent soumis à leurs propres licences. Le présent contrat ne limite en rien vos droits au titre de ces licences.
+
+8. MISES À JOUR
+L'Auteur peut publier des mises à jour, mais n'est tenu de fournir ni mises à jour, ni assistance, ni maintenance.
+
+9. ABSENCE DE GARANTIE
+DANS TOUTE LA MESURE PERMISE PAR LA LOI, LE LOGICIEL EST FOURNI « EN L'ÉTAT » ET « SELON DISPONIBILITÉ », SANS GARANTIE D'AUCUNE SORTE, EXPRESSE OU IMPLICITE, Y COMPRIS LES GARANTIES DE QUALITÉ MARCHANDE, D'ADÉQUATION À UN USAGE PARTICULIER, DE NON-CONTREFAÇON, OU DE FONCTIONNEMENT ININTERROMPU ET SANS ERREUR.
+
+10. LIMITATION DE RESPONSABILITÉ
+DANS TOUTE LA MESURE PERMISE PAR LA LOI, L'AUTEUR NE SAURAIT ÊTRE TENU RESPONSABLE DES DOMMAGES INDIRECTS, ACCESSOIRES, SPÉCIAUX OU CONSÉCUTIFS, NI DE TOUTE PERTE DE DONNÉES, DE BÉNÉFICES OU DE REVENUS, RÉSULTANT DE L'UTILISATION OU DE L'IMPOSSIBILITÉ D'UTILISER LE LOGICIEL, MÊME S'IL A ÉTÉ INFORMÉ DE LA POSSIBILITÉ DE TELS DOMMAGES. Aucune disposition du présent contrat n'exclut une responsabilité qui ne peut être exclue par la loi applicable, ni ne porte atteinte aux droits impératifs des consommateurs.
+
+11. DURÉE ET RÉSILIATION
+Le présent contrat prend effet à l'acceptation et dure jusqu'à sa résiliation. Il prend fin automatiquement si vous ne respectez pas l'une de ses conditions. Vous pouvez y mettre fin à tout moment en désinstallant le Logiciel et en supprimant toutes ses copies. Les articles 3, 4, 9, 10 et 12 survivent à la résiliation.
+
+12. DISPOSITIONS GÉNÉRALES
+Le présent contrat s'applique dans le monde entier, où que vous soyez. Il est régi par la loi applicable au lieu de résidence de l'Auteur, sans préjudice des règles impératives de protection des consommateurs de votre pays de résidence. Si une disposition est jugée inapplicable, les autres dispositions restent en vigueur. Le présent contrat constitue l'intégralité de l'accord entre vous et l'Auteur concernant le Logiciel. L'Auteur peut modifier ce contrat pour les versions futures du Logiciel ; la version affichée lors de l'installation s'applique à cette version.
+
+Pour toute question : safidymahefa03@gmail.com
+
+© 2026 Safidy Mahefa. Tous droits réservés.
