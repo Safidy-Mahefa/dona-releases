@@ -8,7 +8,7 @@
 
 [![Dernière version](https://img.shields.io/github/v/release/Safidy-Mahefa/dona-releases?label=version&color=2f7d6d)](https://github.com/Safidy-Mahefa/dona-releases/releases/latest)
 ![Windows 64 bits](https://img.shields.io/badge/Windows-64%20bits-0078D6)
-![De Madagascar](https://img.shields.io/badge/Fait_à-Madagascar 🇲🇬-555)
+![De Madagascar](https://img.shields.io/badge/Fait_à-Madagascar•🇲🇬-555)
 
 
 **Français** · [English](README.en.md)
